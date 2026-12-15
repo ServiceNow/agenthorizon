@@ -1,5 +1,15 @@
 data/*
 
+# Public task definitions only; recordings and other data stay excluded.
+!data/README.md
+!data/LICENSE
+!data/creativity.csv
+!data/data_science.csv
+!data/development.csv
+!data/education.csv
+!data/general.csv
+!data/productivity.csv
+
 # Track benchmark JSONL/label/split files (all <100MB); ignore large media dirs.
 !data/standard/
 data/standard/*
