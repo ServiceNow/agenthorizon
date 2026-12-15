@@ -12,10 +12,11 @@ A long-horizon benchmark for evaluating judges of computer-use agents. AgentHori
 
 ## Repository layout
 
-This repository is the **evaluation harness**: code, prompts, and judge implementations. The **benchmark data** (trajectories, screenshots, labels) is distributed separately as a dataset, see [Getting the data](#getting-the-data).
+This repository contains the **evaluation harness** (code, prompts, and judge implementations) and [task definitions](data/README.md). Recorded trajectories, screenshots, and labels are distributed separately; see [Getting the data](#getting-the-data).
 
 | Path | Description |
 |---|---|
+| `data/` | Task definitions only: 850 instructions in six domain CSVs, under a folder-specific license. |
 | `scripts/` | CLI utilities: convert trajectories, render Markdown, run evaluations, analyze results, build splits |
 | `llm_judges/` | Judge implementation and trajectory preprocessing (compress / filter / summarize) |
 | `prompts/evaluate_trajectory.txt` | The judge evaluation prompt |
@@ -28,6 +29,14 @@ This repository is the **evaluation harness**: code, prompts, and judge implemen
 | `docs/supplementary-results.md` | Exhaustive submitted-split model-interface grids and failure-type diagnostics |
 
 ## Getting the data
+
+### Task definitions
+
+The [task-definition CSVs](data/README.md) contain 850 distinct instructions from 425 instruction pairs, grouped by domain. They include task metadata, not recordings, action logs, or judgment labels. Embedded credentials are replaced with placeholders.
+
+These task definitions are licensed under [Apache 2.0](data/LICENSE). Copyright © 2026 ServiceNow, Inc. and AgentHorizon contributors. This license applies only to the task definitions and metadata in `data/*.csv`, not the rest of the repository or the full dataset.
+
+### Full benchmark
 
 The benchmark data is hosted as a dataset on the Hugging Face Hub:
 **https://huggingface.co/datasets/ServiceNow/AgentHorizon**
